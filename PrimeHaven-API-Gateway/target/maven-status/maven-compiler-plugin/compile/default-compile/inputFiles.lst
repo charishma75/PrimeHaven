@@ -1,0 +1,5 @@
+C:\Users\laksh\Documents\STSWorkspace\PrimeHaven-API-Gateway\src\main\java\com\primehaven\gateway\config\GatewayRoutesConfig.java
+C:\Users\laksh\Documents\STSWorkspace\PrimeHaven-API-Gateway\src\main\java\com\primehaven\gateway\controller\SwaggerDocsController.java
+C:\Users\laksh\Documents\STSWorkspace\PrimeHaven-API-Gateway\src\main\java\com\primehaven\gateway\filter\JwtAuthenticationGlobalFilter.java
+C:\Users\laksh\Documents\STSWorkspace\PrimeHaven-API-Gateway\src\main\java\com\primehaven\gateway\PrimeHavenApiGatewayApplication.java
+C:\Users\laksh\Documents\STSWorkspace\PrimeHaven-API-Gateway\src\main\java\com\primehaven\gateway\util\JwtUtil.java

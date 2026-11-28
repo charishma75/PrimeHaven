@@ -1,0 +1,6 @@
+com\primehaven\property\entity\Property.class
+com\primehaven\property\repository\PropertyRepository.class
+com\primehaven\property\service\PropertyService.class
+com\primehaven\property\controller\PropertyController.class
+com\primehaven\property\config\DataInitializer.class
+com\primehaven\property\PrimeHavenPropertyServiceApplication.class

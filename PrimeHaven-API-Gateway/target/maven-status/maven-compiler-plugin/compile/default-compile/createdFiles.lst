@@ -1,0 +1,5 @@
+com\primehaven\gateway\controller\SwaggerDocsController.class
+com\primehaven\gateway\filter\JwtAuthenticationGlobalFilter.class
+com\primehaven\gateway\config\GatewayRoutesConfig.class
+com\primehaven\gateway\PrimeHavenApiGatewayApplication.class
+com\primehaven\gateway\util\JwtUtil.class

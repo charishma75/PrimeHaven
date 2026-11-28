@@ -1,0 +1,5 @@
+com\primehaven\inquiry\PrimeHavenInquiryServiceApplication.class
+com\primehaven\inquiry\controller\InquiryController.class
+com\primehaven\inquiry\entity\Inquiry.class
+com\primehaven\inquiry\repository\InquiryRepository.class
+com\primehaven\inquiry\service\InquiryService.class
